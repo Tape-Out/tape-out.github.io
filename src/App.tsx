@@ -7,7 +7,7 @@ export default function App() {
       <header className="hero">
         <div className="naming">
           <div className="lockup">
-            <h1 className="mark" aria-label="息壤 Xirang">
+            <h1 className="mark" aria-label="XiRang">
               <span className="glyph" aria-hidden="true">息</span>
               <span className="glyph two" aria-hidden="true">壤</span>
             </h1>
@@ -16,9 +16,9 @@ export default function App() {
             </p>
           </div>
           <p className="lead">
-            硬件按件装配。
+            Hardware, modularized.
             <br />
-            一套规范，一个包管理器。
+            One specification. One package manager.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ export default function App() {
 
       <hr className="rule" />
 
-      <section className="shelves" aria-label="目录">
+      <section className="shelves" aria-label="Catalog">
         {shelves.map((s) => (
           <div key={s.key} className="shelf">
             <h2>{s.name}</h2>
@@ -43,7 +43,7 @@ export default function App() {
       </section>
 
       <footer className="foot">
-        <a href="https://github.com/Tape-Out">源码在 GitHub</a>
+        <a href="https://github.com/Tape-Out">Source on GitHub</a>
       </footer>
     </main>
   );
